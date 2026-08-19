@@ -1,0 +1,13 @@
+{
+  "id": "otto.debug.extension",
+  "name": "Otto Debug Extension",
+  "version": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "description": "Provides command and API tracing with user-friendly debug summaries.",
+  "author": "Otto Systems",
+  "entrypoints": {
+    "core": "src/debug-core.ts",
+    "commands": "src/debug-commands.ts"
+  },
+  "capabilities": ["debug", "trace", "diagnostics"]
+}
